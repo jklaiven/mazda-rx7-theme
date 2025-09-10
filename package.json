@@ -1,0 +1,27 @@
+{
+  "name": "mazda-rx7-theme",
+  "displayName": "Mazda RX7 Theme",
+  "description": "Tema inspirado no Mazda RX-7 e CSS retrô",
+  "publisher": "SEU_PUBLISHER_ID",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jklaiven/mazda-rx7-theme"
+  },
+  "icon": "logo-Rx7.png",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mazda RX7 Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Mazda-RX7-Theme-color-theme.json"
+      }
+    ]
+  }
+}
